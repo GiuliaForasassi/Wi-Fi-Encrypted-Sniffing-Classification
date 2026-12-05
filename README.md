@@ -291,6 +291,17 @@ Despite the promising results, the relatively small dataset limits the assessmen
 
 ---
 
+## 📁 Repository Structure
+
+- 📂 [assets/](./assets/) — Figures and visual resources.
+- 🐍 [extract_data.py](./extract_data.py) — Network traffic feature extraction.
+- 🐍 [experiments.py](./experiments.py) — Machine learning experiments and model evaluation.
+- 🐍 [utils.py](./utils.py) — Utility functions for data processing and analysis.
+- 📄 [Report_Giulia_Forasassi.pdf](./Report_Giulia_Forasassi.pdf) — Technical project report.
+- 📝 [README.md](./README.md) — Project documentation.
+
+---
+
 ## 📄 Project Report
 
 For a detailed description of the data collection process, feature extraction methodology, machine learning algorithms and experimental results, please refer to the complete project report.
