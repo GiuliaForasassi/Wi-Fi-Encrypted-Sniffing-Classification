@@ -75,3 +75,65 @@ Each traffic recording was stored in **PCAPNG format**, with a capture duration 
 ---
 
 
+## 📂 Dataset & Features
+
+The custom dataset consists of **80 network traffic recordings**, evenly distributed across four application categories. Each recording contains encrypted Wi-Fi packets stored in PCAPNG format.
+
+<table width="100%">
+  <tr>
+    <td width="35%">
+      <table>
+        <tr><th>Property</th><th>Value</th></tr>
+        <tr><td>Traffic samples</td><td>80</td></tr>
+        <tr><td>Number of classes</td><td>4</td></tr>
+        <tr><td>Samples per class</td><td>20</td></tr>
+        <tr><td>Extracted features</td><td>12</td></tr>
+        <tr><td>File format</td><td>PCAPNG</td></tr>
+        <tr><td>Capture duration</td><td>50–120 s</td></tr>
+      </table>
+    </td>
+    <td align="center" width="65%">
+      <img src="./assets/dataset_categories.png" width="500" alt="Network traffic categories" />
+      <br />
+      <em>Traffic categories and sample distribution</em>
+    </td>
+  </tr>
+</table>
+
+The dataset is **fully balanced**, with 20 samples per class.
+
+### Feature Extraction
+
+A total of **12 statistical and temporal features** were extracted from the captured network traffic using **PyShark**, without requiring access to decrypted packet payloads.
+
+<p align="center">
+  <img src="./assets/feature_extraction.png" width="650" alt="Network traffic feature extraction" />
+  <br />
+  <em>Statistical and temporal feature extraction</em>
+</p>
+
+#### Directional Features
+
+The following features were computed separately for upload and download traffic, resulting in **8 directional features**.
+
+| Feature | Upload | Download |
+| :--- | :---: | :---: |
+| Total packet length | ✓ | ✓ |
+| Average inter-arrival time | ✓ | ✓ |
+| Maximum inter-arrival time | ✓ | ✓ |
+| Minimum inter-arrival time | ✓ | ✓ |
+
+#### Flow-Level Features
+
+Four additional features were extracted from the overall network flow.
+
+| Feature | Description |
+| :--- | :--- |
+| Flow duration | Time between the first and last packet |
+| Data packets (%) | Proportion of data packets |
+| Control packets (%) | Proportion of control packets |
+| Management packets (%) | Proportion of management packets |
+
+---
+
+
