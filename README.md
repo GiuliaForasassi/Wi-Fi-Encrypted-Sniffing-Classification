@@ -33,3 +33,18 @@
 
 ---
 
+## 📝 Abstract
+
+This project investigates **supervised machine learning techniques for encrypted Wi-Fi traffic classification**, aiming to identify different types of network applications using statistical packet-level features without decrypting packet payloads.
+
+The project covers four main stages:
+
+- **Data Collection** — wireless traffic acquisition using Wireshark in monitor mode.
+- **Feature Extraction** — extraction of statistical and temporal features from captured network traffic using PyShark.
+- **Traffic Classification** — comparative evaluation of Decision Tree, Random Forest, Gradient Boosting and Multilayer Perceptron classifiers.
+- **Performance Evaluation** — Leave-One-Out Cross-Validation, t-SNE visualization and confusion matrix analysis.
+
+The best-performing model, a **Multilayer Perceptron (MLP)**, achieved a classification accuracy of **92.50%**.
+
+---
+
