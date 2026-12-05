@@ -314,10 +314,10 @@ For a detailed description of the data collection process, feature extraction me
 <a href="https://github.com/GiuliaForasassi">
   <img src="https://img.shields.io/badge/GitHub-443568?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/giulia-forasassi/">
   <img src="https://img.shields.io/badge/LinkedIn-443568?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:giulis13@hotmail.it">
   <img src="https://img.shields.io/badge/Email-443568?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
