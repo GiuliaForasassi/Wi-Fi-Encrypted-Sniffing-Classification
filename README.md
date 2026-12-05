@@ -137,3 +137,42 @@ Four additional features were extracted from the overall network flow.
 ---
 
 
+## 🧠 Methodology
+
+Four **supervised machine learning algorithms** were evaluated to classify encrypted Wi-Fi traffic based on the 12 extracted statistical and temporal features.
+
+<p align="center">
+  <img src="./assets/ml_classifiers.png" width="650" alt="Machine learning classifiers" />
+  <br />
+  <em>Overview of the supervised machine learning algorithms</em>
+</p>
+
+### 1. Decision Tree
+
+A tree-based classifier that learns hierarchical decision rules from the extracted traffic features.
+
+### 2. Random Forest
+
+An ensemble of decision trees that combines multiple predictions to improve robustness and generalization.
+
+### 3. Gradient Boosting
+
+An ensemble learning technique that sequentially trains weak learners to minimize classification errors.
+
+### 4. Multilayer Perceptron (MLP)
+
+A feedforward neural network capable of learning nonlinear relationships between network traffic features and application categories.
+
+### Classification Pipeline
+
+Each classifier was independently trained and evaluated using the extracted feature vectors to predict one of the four traffic categories, without requiring packet payload decryption.
+
+<p align="center">
+  <img src="./assets/classification_pipeline.png" width="700" alt="Traffic classification pipeline" />
+  <br />
+  <em>Supervised machine learning pipeline for encrypted traffic classification</em>
+</p>
+
+---
+
+
