@@ -52,7 +52,7 @@ The best-performing model, a **Multilayer Perceptron (MLP)**, achieved a classif
 
 ## 📡 Data Collection
 
-Unlike projects based on publicly available datasets, this project involved the creation of a **custom network traffic dataset** through wireless packet capturing using Wireshark.
+A **custom network traffic dataset** was created by capturing encrypted Wi-Fi traffic using Wireshark on a Linux operating system.
 
 ### Packet Sniffing
 
