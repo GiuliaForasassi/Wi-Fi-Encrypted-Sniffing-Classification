@@ -293,5 +293,36 @@ Despite the promising results, the relatively small dataset limits the assessmen
 
 ---
 
+## 📄 Project Report
+
+For a detailed description of the data collection process, feature extraction methodology, machine learning algorithms and experimental results, please refer to the complete project report.
+
+<p align="center">
+  <a href="./Report_Giulia_Forasassi.pdf">
+    <img src="https://img.shields.io/badge/Read_Project_Report-443568?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Project Report" />
+  </a>
+</p>
+
+---
+
+## 👩🏻‍💻 Author
+
+<div align="center">
+
+**Giulia Forasassi**
+
+*Computer Science and Engineering — Politecnico di Milano*
+
+<a href="https://github.com/GiuliaForasassi">
+  <img src="https://img.shields.io/badge/GitHub-443568?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="YOUR_LINKEDIN_URL">
+  <img src="https://img.shields.io/badge/LinkedIn-443568?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:YOUR_EMAIL">
+  <img src="https://img.shields.io/badge/Email-443568?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+</div>
 
 
