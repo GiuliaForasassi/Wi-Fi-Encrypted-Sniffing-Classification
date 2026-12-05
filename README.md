@@ -212,3 +212,70 @@ Where:
 ---
 
 
+## 📊 Experimental Results
+
+### Dataset Visualization
+
+To investigate the separability of the four traffic categories, **t-distributed Stochastic Neighbor Embedding (t-SNE)** was applied to project the 12-dimensional feature vectors into a two-dimensional space.
+
+<p align="center">
+  <img src="./assets/tsne_visualization.png" width="600" alt="t-SNE visualization of the network traffic dataset" />
+  <br />
+  <em>Two-dimensional t-SNE projection of the network traffic dataset</em>
+</p>
+
+The visualization shows that **Video and Video Calls** are more easily distinguishable, while **Email and Web Browsing** exhibit greater overlap, making their classification more challenging.
+
+### Model Performance Comparison
+
+The four supervised machine learning classifiers were evaluated using Leave-One-Out Cross-Validation to compare their classification performance.
+
+<table width="100%">
+  <tr>
+    <td width="40%">
+      <table>
+        <tr><th>Model</th><th>Accuracy</th></tr>
+        <tr><td>Decision Tree</td><td>85.00%</td></tr>
+        <tr><td>Random Forest</td><td>88.80%</td></tr>
+        <tr><td>Gradient Boosting</td><td>87.50%</td></tr>
+        <tr><td><strong>Multilayer Perceptron</strong></td><td><strong>92.50%</strong></td></tr>
+      </table>
+    </td>
+    <td align="center" width="60%">
+      <img src="./assets/model_comparison.png" width="500" alt="Model accuracy comparison" />
+      <br />
+      <em>LOOCV accuracy comparison</em>
+    </td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td align="center"><h2>92.50%</h2>Best Accuracy</td>
+    <td align="center"><h2>+7.5 pp</h2>vs. Decision Tree</td>
+    <td align="center"><h2>74/80</h2>Correct Predictions</td>
+  </tr>
+</table>
+
+The **Multilayer Perceptron (MLP)** achieved the highest classification accuracy of **92.50%**, outperforming all the other evaluated classifiers.
+
+### Confusion Matrix Analysis
+
+To further investigate the classification performance of the best-performing model, a **confusion matrix** was generated for the Multilayer Perceptron.
+
+<p align="center">
+  <img src="./assets/confusion_matrix.png" width="600" alt="MLP confusion matrix" />
+  <br />
+  <em>Confusion matrix of the MLP classifier</em>
+</p>
+
+#### Key Findings
+
+- **Video and Video Calls** are more easily distinguishable.
+- **Email and Web Browsing** are the most frequently confused traffic categories.
+- The classification results are consistent with the patterns observed in the t-SNE visualization.
+
+---
+
+
+
