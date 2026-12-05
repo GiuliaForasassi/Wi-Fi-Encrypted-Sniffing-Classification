@@ -136,7 +136,6 @@ Four additional features were extracted from the overall network flow.
 
 ---
 
-
 ## 🧠 Methodology
 
 Four **supervised machine learning algorithms** were evaluated to classify encrypted Wi-Fi traffic based on the 12 extracted statistical and temporal features.
@@ -172,6 +171,43 @@ Each classifier was independently trained and evaluated using the extracted feat
   <br />
   <em>Supervised machine learning pipeline for encrypted traffic classification</em>
 </p>
+
+---
+
+## ⚙️ Evaluation Strategy
+
+Due to the limited size of the dataset, **Leave-One-Out Cross-Validation (LOOCV)** was adopted to evaluate the performance of the four classifiers.
+
+At each iteration, one sample is used for testing, while the remaining 79 samples are used for training. This process is repeated until every sample has been used exactly once as a test instance.
+
+<table align="center">
+  <tr>
+    <td align="center"><h2>80</h2>Iterations</td>
+    <td align="center"><h2>79</h2>Training Samples</td>
+    <td align="center"><h2>1</h2>Test Sample</td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="./assets/cross_validation.png" width="650" alt="Leave-One-Out Cross-Validation" />
+  <br />
+  <em>Leave-One-Out Cross-Validation with 80 samples</em>
+</p>
+
+### Evaluation Metric
+
+Classification performance was measured using **accuracy**, computed as the average of the individual predictions across all 80 iterations.
+
+$$
+\text{Accuracy} = \frac{1}{N}\sum_{i=1}^{N}\mathbb{1}(\hat{y}_i=y_i)
+$$
+
+Where:
+
+- $N = 80$ is the total number of samples.
+- $y_i$ is the true class label.
+- $\hat{y}_i$ is the predicted class label.
+- $\mathbb{1}$ is the indicator function, equal to 1 for a correct prediction and 0 otherwise.
 
 ---
 
