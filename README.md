@@ -67,7 +67,6 @@ The wireless network interface was configured in **monitor mode** on a Linux ope
 <p align="center">
   <img src="./assets/ta_pipeline.png" width="600" alt="Wireless traffic acquisition pipeline" />
   <br />
-  <em>Wireless traffic acquisition pipeline</em>
 </p>
 
 Each traffic recording was stored in **PCAPNG format**, with a capture duration ranging from **50 seconds to 2 minutes**.
