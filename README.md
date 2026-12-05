@@ -211,7 +211,6 @@ Where:
 
 ---
 
-
 ## 📊 Experimental Results
 
 ### Dataset Visualization
@@ -242,7 +241,7 @@ The four supervised machine learning classifiers were evaluated using Leave-One-
       </table>
     </td>
     <td align="center" width="60%">
-      <img src="./assets/model_comparison.png" width="500" alt="Model accuracy comparison" />
+      <img src="./assets/Confronto delle prestazioni dei modelli.png" width="500" alt="Model accuracy comparison" />
       <br />
       <em>LOOCV accuracy comparison</em>
     </td>
