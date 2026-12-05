@@ -35,7 +35,9 @@
 
 ## 📝 Abstract
 
-This project investigates **supervised machine learning techniques for encrypted Wi-Fi traffic classification**, aiming to identify different types of network applications using statistical packet-level features without decrypting packet payloads.
+This project investigates **supervised machine learning techniques for encrypted Wi-Fi traffic classification**.
+
+The goal is to identify different types of network applications using statistical packet-level features, without decrypting packet payloads.
 
 The project covers four main stages:
 
