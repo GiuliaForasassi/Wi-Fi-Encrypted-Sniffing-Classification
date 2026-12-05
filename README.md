@@ -294,10 +294,11 @@ Despite the promising results, the relatively small dataset limits the assessmen
 ## 📁 Repository Structure
 
 - 📂 [assets/](./assets/) — Figures and visual resources.
-- 🐍 [extract_data.py](./extract_data.py) — Network traffic feature extraction.
+- 🐍 [extract_data.py](./extract_data.py) — Script for network traffic feature extraction and preprocessing.
 - 🐍 [experiments.py](./experiments.py) — Machine learning experiments and model evaluation.
 - 🐍 [utils.py](./utils.py) — Utility functions for data processing and analysis.
 - 📄 [Report_Giulia_Forasassi.pdf](./Report_Giulia_Forasassi.pdf) — Technical project report.
+- 📄 [Towards_the_Deployment_of_Machine_Learning_for_Encrypted_Traffic_Classification.pdf](./Towards_the_Deployment_of_Machine_Learning_for_Encrypted_Traffic_Classification.pdf) — Reference paper related to encrypted traffic classification.
 - 📝 [README.md](./README.md) — Project documentation.
 
 ---
