@@ -50,3 +50,28 @@ The best-performing model, a **Multilayer Perceptron (MLP)**, achieved a classif
 
 ---
 
+## 📡 Data Collection
+
+Unlike projects based on publicly available datasets, this project involved the creation of a **custom network traffic dataset** through wireless packet capturing using Wireshark.
+
+### Packet Sniffing
+
+Network traffic was captured using **Wireshark**, an open-source network protocol analyzer, to collect encrypted Wi-Fi frames for subsequent traffic analysis and classification.
+
+### Monitor Mode
+
+The wireless network interface was configured in **monitor mode** on a Linux operating system, allowing the acquisition of wireless frames without requiring an association with the access point.
+
+### Traffic Acquisition Pipeline
+
+<p align="center">
+  <img src="./assets/traffic_acquisition.png" width="600" alt="Wireless traffic acquisition pipeline" />
+  <br />
+  <em>Wireless traffic acquisition pipeline</em>
+</p>
+
+Each traffic recording was stored in **PCAPNG format**, with a capture duration ranging from **50 seconds to 2 minutes**.
+
+---
+
+
