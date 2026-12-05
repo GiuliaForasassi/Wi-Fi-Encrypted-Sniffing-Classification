@@ -276,5 +276,22 @@ To further investigate the classification performance of the best-performing mod
 
 ---
 
+## 🎯 Conclusions
+
+This project demonstrates the potential of **supervised machine learning for encrypted Wi-Fi traffic classification**, relying exclusively on statistical and temporal network traffic features without requiring packet payload decryption.
+
+### Key Achievements
+
+- Creation of a **custom, balanced network traffic dataset**.
+- Extraction of **12 statistical and temporal features** from encrypted Wi-Fi traffic.
+- Comparative evaluation of **four supervised machine learning classifiers**.
+- Achievement of **92.50% classification accuracy** using a Multilayer Perceptron.
+
+### Limitations & Future Work
+
+Despite the promising results, the relatively small dataset limits the assessment of model generalization. Future work could focus on collecting larger and more diverse datasets, extending the number of traffic categories, and investigating additional classification techniques.
+
+---
+
 
 
