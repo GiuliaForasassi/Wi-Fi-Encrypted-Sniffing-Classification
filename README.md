@@ -2,7 +2,7 @@
 <!-- HEADER -->
 
 <p align="center">
-  <img src="./assets/wifi_header.png" width="100%" alt="Wi-Fi Encrypted Traffic Classification Header" />
+  <img src="./assets/Wi-Fi Encrypted Traffic Classification.png" width="100%" alt="Wi-Fi Encrypted Traffic Classification Header" />
 </p>
 
 <h1 align="center">Wi-Fi Encrypted Traffic Classification</h1>
